@@ -1,6 +1,10 @@
 
 # Mobilidade Rio
-O Mobilidade Rio é um aplicativo desenvolvido em React pela equipe de inovação da Secretaria Municipal de Transportes do Rio de Janeiro (SMTR) para ajudar os usuários a planejarem suas viagens na cidade. O app oferece informações em tempo real sobre o tempo de chegada dos ônibus e a localização dos pontos e estações de BRT. Com base nesses dados, o usuário pode escolher a melhor rota para chegar ao seu destino, economizando tempo e evitando transtornos.
+O aplicativo Mobilidade Rio utiliza dados do [GTFS](gtfs.org) da cidade do Rio de Janeiro para fornecer informações sobre os ônibus convencionais e BRTs que circulam pela cidade. Com o Mobilidade Rio, você pode pesquisar por códigos de paradas de ônibus ou apontar a câmera do seu smartphone para o QR Code presente na plataforma ou ponto de ônibus para visualizar as informações sobre os ônibus que passam no local.
+
+Ao pesquisar por um código, o aplicativo exibe uma lista de linhas de ônibus que passam pelo local, você também pode visualizar o trajeto completo delas.
+
+O Mobilidade Rio possui duas versões, uma para ônibus convencionais e outra para BRTs. Na versão para ônibus convencionais, você pode visualizar informações sobre as linhas que passam em determinada parada e todo seu trajeto. Já na versão para BRTs, além das informações sobre as linhas, o aplicativo também exibe a localização dos ônibus no corredor BRT em tempo real e seu tempo estimado de chegada, permitindo que você planeje sua viagem com mais precisão.
 
 
 ## Rodando localmente
@@ -31,12 +35,16 @@ Inicie o app
 ```bash
   npm run dev
 ```
-## [Se familiarizando](https://github.com/RJ-SMTR/mobilidade-rio-api/wiki/estrutura)
-### O app é divido em 2 telas principais: 
-- Tela inicial
-<img width="326" alt="Captura de Tela 2023-04-28 às 11 30 58" src="https://user-images.githubusercontent.com/82231197/235175798-ec9e0594-065e-4760-b8c6-5a92c5b32437.png">
+## Como funciona?
 
-- Tela com mapa e cards de informações. Essa tela pode conter 2 temas diferentes que são separados por ``location_type`` (https://gtfs.org/schedule/reference/#stopstxt):
-<img width="331" alt="BRT" src="https://user-images.githubusercontent.com/82231197/235176938-e010a9c0-ef00-4649-be2d-b142ca9280cd.png">
-<img width="329" alt="Captura de Tela 2023-04-28 às 11 36 30" src="https://user-images.githubusercontent.com/82231197/235177055-e4625091-4174-442a-ac55-de48bf903a02.png">
+1. Abra o aplicativo no seu smartphone.
+2. Para buscar informações sobre um ponto de ônibus convencional ou plataforma BRT, pesquise pelo código ou nome da parada ou aponte a câmera do seu smartphone para o QR Code presente na estação ou ponto de ônibus.
+3. Ao pesquisar pelo código ou escanear o QR Code, o aplicativo exibirá informações sobre as linhas de ônibus que passam por aquele ponto ou plataforma, no mapa é possível visualizar a localização que foi pesquisada.
+4. Na versão para ônibus convencionais e BRTs, você pode visualizar o trajeto completo da linha no mapa e a sequência de pontos.
+5. Na versão para BRTs, o aplicativo também exibe a localização dos ônibus no corredor BRT e os horários de chegada de cada ônibus na plataforma pesquisada, permitindo que você planeje sua viagem com mais precisão.
+
+Para mais informações sobre como o app funciona ver a [estrutura](https://github.com/RJ-SMTR/mobilidade-rio-app/wiki/estrutura)
+
+
+
 
