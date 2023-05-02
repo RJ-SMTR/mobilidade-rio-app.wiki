@@ -2,7 +2,7 @@
 
 O projeto é organizado da seguinte forma:
 
-- [**src**](https://github.com/RJ-SMTR/mobilidade-rio-app/tree/master/src): pasta principal do projeto, contendo todo o código fonte, nessa pasta além dos arquivos padrão do React([App.jsx](#App), [main.jsx](#main)) é possível encontrar [components](#components), assets, pages, [hooks](#hooks) e services.
+- [**src**](https://github.com/RJ-SMTR/mobilidade-rio-app/tree/master/src): pasta principal do projeto, contendo todo o código fonte, nessa pasta além dos arquivos padrão do React([App.jsx](#App), [main.jsx](#main)) é possível encontrar components, assets, pages, hooks e services.
 
 <a name="components">
 
@@ -409,6 +409,8 @@ if (window.location.hostname === 'mobilidade.rio') {
 
 export const gps = axios.create({ baseURL })
 ```
+## Assets
+É a pasta que possui todas as imagens e estilizações globais do app.
 
 
 
